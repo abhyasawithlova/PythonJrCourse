@@ -18,4 +18,21 @@ For example. SQLite, Oracle, PostgreSQL, etc..
 
 ## UI Wireframe design
 
-![alt text](image.png)
+![alt text](assets/image.png)
+
+# What could be improved?
+
+## Completed
+
+- Inventory Page, where we are showing the list of medicines available in the inventory.
+- Add Medicine Page, where we can add new medicine to the inventory.
+- Update Medicine Page, where we can edit the existing medicine in the inventory.
+- Delete Medicine Page, where we can delete the existing medicine in the inventory.
+
+## Pending/Todo
+
+- Implement Profile page, where you can allow user to update their profile. i.e Name, Age, Contact.
+  ![alt text](assets/image-1.png)
+- View Profile, where you can show the current profile information.
+- Implement a search functionality, where you can search for a medicine in the inventory.
+  ![alt text](assets/image-2.png)
